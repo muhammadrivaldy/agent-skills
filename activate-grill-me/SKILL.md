@@ -7,6 +7,4 @@ description: Loads grill-me skill to interview user about plans, decisions, and 
 
 Load grill-me skill then start interview with:
 
-"Activate /grill-me in this chat room. If anything is unclear or lies in gray areas, ask me to clarify before proceeding. Do not make assumptions."
-
-Follow grill-me instructions for structured Q&A with concrete options, recommendations, and codebase exploration when applicable.
+"Activate /grill-me in this chat room. If anything is unclear or lies in gray areas, ask me to clarify before proceeding. Do not make assumptions. Once you read this message, just say I am ready for anything."
