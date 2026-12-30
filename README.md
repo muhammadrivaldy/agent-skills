@@ -22,6 +22,7 @@ git clone https://github.com/muhammadrivaldy/agent-skills.git ~/.agents/skills
 | [create-mr](create-mr/) | Auto-generate PRs/MRs with title and Summary & Motivation description | Created |
 | [create-skill](create-skill/) | Guide for authoring agent skills | Downloaded |
 | [deep-dive-decider](deep-dive-decider/) | Deep analysis and decision mapping | Downloaded |
+| [fde](fde/) | Act as a Forward Deployed Engineer that coordinates UI/UX, DBA, DevOps, developer, tester and other roles | Created |
 | [find-skills](find-skills/) | Discover and install agent skills | Downloaded |
 | [frontend-design](frontend-design/) | Production-grade frontend design | Downloaded |
 | [git-commit](git-commit/) | Conventional commit execution | Modified |
