@@ -1,11 +1,11 @@
 ---
 name: create-mr
-description: "Analyze code changes and create GitHub PRs or GitLab MRs with auto-generated title and structured description. Detects platform from remote URL, analyzes git diff against target branch, determines change type/scope/breaking changes. Generates description covering: summary, motivation, key changes, breaking changes, testing, related issues, deployment notes, and checklist. Use when user asks to create a PR, MR, pull request, or merge request."
+description: "Analyze code changes and create GitHub PRs or GitLab MRs with auto-generated title and a description containing only Summary and Motivation. Detects platform from remote URL, analyzes git diff against target branch, determines change type/scope/breaking changes. Use when user asks to create a PR, MR, pull request, or merge request."
 ---
 
 # Create MR/PR
 
-Analyze git diff against a target branch, generate a structured PR/MR with auto-title and detailed description, then submit via `gh` or `glab` CLI.
+Analyze git diff against a target branch, generate a PR/MR with auto-title and a description containing only `Summary` and `Motivation`, then submit via `gh` or `glab` CLI.
 
 ## When to use
 
@@ -57,6 +57,8 @@ From the diff output, determine:
 | **New env vars** | `.env.example` or `process.env` additions               |
 | **New deps**     | `package.json`, `requirements.txt`, `go.mod` changes    |
 
+Use these findings for the title and as context when writing `Summary` and `Motivation`. Do not turn them into separate description sections.
+
 ### 5. Generate title
 
 Format: `<type>(<scope>): <description>`
@@ -69,7 +71,14 @@ Rules:
 
 ### 6. Generate description
 
-Pull from the template at `references/description-template.md`. Include only sections with relevant content. Omit empty sections (except Checklist).
+Pull from the template at `references/description-template.md`.
+
+The description must **always** contain only these two sections, in this order:
+
+1. `## Summary` — what changed, which system/area, what behavior changed.
+2. `## Motivation` — the problem being solved, user impact, or business context.
+
+Never add any other sections (e.g. Key Changes, Breaking Changes, Testing, Deployment Notes, Checklist). If something notable — such as a breaking change, migration, new env var, or testing caveat — matters to reviewers, mention it as a sentence inside `Summary` or `Motivation` instead of creating a new section.
 
 ### 7. Create PR/MR
 
@@ -95,7 +104,7 @@ MRBODY
 
 Show the URL and a summary:
 
-```
+```text
 Created PR: https://github.com/owner/repo/pull/123
 Type: feat(auth) — implement JWT login
 Target: main
@@ -107,5 +116,5 @@ See `references/description-template.md` for the full description template.
 
 ## Platform CLI Installation
 
-- **GitHub (`gh`)**: `brew install gh` or https://cli.github.com
-- **GitLab (`glab`)**: `brew install glab` or https://gitlab.com/gitlab-org/cli
+- **GitHub (`gh`)**: `brew install gh` or <https://cli.github.com>
+- **GitLab (`glab`)**: `brew install glab` or <https://gitlab.com/gitlab-org/cli>

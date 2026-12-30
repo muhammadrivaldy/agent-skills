@@ -19,7 +19,7 @@ git clone https://github.com/muhammadrivaldy/agent-skills.git ~/.agents/skills
 | Skill | Description | Origin |
 |---|---|---|
 | [clean-code](clean-code/) | Clean Code principles by Robert C. Martin | Downloaded |
-| [create-mr](create-mr/) | Auto-generate PRs/MRs with structured descriptions | Created |
+| [create-mr](create-mr/) | Auto-generate PRs/MRs with title and Summary & Motivation description | Created |
 | [create-skill](create-skill/) | Guide for authoring agent skills | Downloaded |
 | [deep-dive-decider](deep-dive-decider/) | Deep analysis and decision mapping | Downloaded |
 | [find-skills](find-skills/) | Discover and install agent skills | Downloaded |
